@@ -17,11 +17,12 @@ git checkout gh-pages
 make sure you are on the right branch 
 git branch
 
-move SPGL1_python_port out of repo
+move SPGL1_python_port out of repo and ca_soure_extraction
 
-type 
-git rm *
-rm *.html
+move the build/html content into the branch 
+git add*
 git commit ...
 git push ....
-move back the content of the html folder within build
+
+
+THIS IS VERY PAINFUL!!!

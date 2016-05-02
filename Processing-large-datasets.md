@@ -18,7 +18,7 @@ There are two functions for performing this memory mapping and retrieval procedu
 
 ### Run the CNMF algorithm on spatially overlapping patches
 
-Once the dataset is saved in a ```.mat``` format we can now apply the CNMF algorithm on spatially overlapping patches in parallel. First we specify the coordinates of the patches using the function [```construct_patches.m```](https://github.com/epnev/ca_source_extraction/blob/master/utilities/memmap/construct_patches.m) The function takes as input the dimensions of the dataset ```sizY``` (excluding the number of timesteps), the size of each patch along each dimension ```siz``` and the amount of overlap ```overlap``` in voxels, in each dimension. The output is a cell array where each entry contains the beginning and end points of a patch for each dimension. 
+Once the dataset is saved in a ```.mmap``` format we can now apply the CNMF algorithm on spatially overlapping patches in parallel. First we specify the coordinates of the patches using the function [```construct_patches.m```](https://github.com/epnev/ca_source_extraction/blob/master/utilities/memmap/construct_patches.m) The function takes as input the dimensions of the dataset ```sizY``` (excluding the number of timesteps), the size of each patch along each dimension ```siz``` and the amount of overlap ```overlap``` in voxels, in each dimension. The output is a cell array where each entry contains the beginning and end points of a patch for each dimension. 
 
 #### ```run_CNMF_patches.m```
 

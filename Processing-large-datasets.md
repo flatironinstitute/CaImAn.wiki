@@ -1,22 +1,20 @@
 ## Processing of large datasets
 
-The purpose of this page is to explain how to use the constrained NMF algorithm to process large datasets that create memory issues. The main steps of this process which is implemented in the file [```demo_memmap.m```](https://github.com/epnev/ca_source_extraction/blob/master/demo_memmap.m) are explained below:
+The purpose of this page is to explain how to use the constrained NMF algorithm to process large datasets that create memory issues. The main steps of this process which is implemented in the file [```demo_patches.py```](https://github.com/agiovann/Constrained_NMF/blob/master/demo_patches.py) are explained below:
 
-### Reading the file and saving it in a memory mapped ```.mat``` file
+### Reading the file and saving it in a memory mapped ```.mmap``` file, readable by the numpy.memmap module
 
-This (time consuming) process has to be executed once for every new dataset. The data is loaded into memory (either the whole dataset at once, or in chunks) and then saved in a ```.mat``` file that contains the following entries:
-- ```Y```: The data in its native dimensions as a 3d array (or 4d array if 3d imaging is performed) where the last dimension is time and each entry corresponds to a different timestep.
-- ```Yr```: The data reshaped as a 2d array with rows corresponding to the different voxels and columns corresponding to the different timesteps.
-- ```nY```: The minimum value over the whole dataset (in case we want to subtract it prior to processing)
-- ```sizY```: The dimensions of ```Y```
+This process has to be executed once for every new dataset. The data is loaded into memory in chunks and then saved incrementally in a ```.mmap``` file in format pixels X frames. The name of the saved file contains information about the original size and array reading order. For instance a file named 
 
-Intuitively it doesn't make sense to store both ```Y``` and ```Yr``` since double the space is required. However we do so (at least for the time being), because empirically it leads to much faster loading and processing of the data in the subsequent steps. 
+Yr_d1_483_d2_492_order_F_frames_1600_.mmap
 
-There are two functions for performing this memory mapping procedure:
-- [```memmap_file.m```](https://github.com/epnev/ca_source_extraction/blob/master/utilities/memmap/memmap_file.m): This function assumes that the whole dataset is stored in a single ```.tif```. It reads the file and saves it in ```.mat``` format in the same folder and with the same name. If the file is too large to fit in memory then it can be read in chunks by setting the variable ```chunksize``` to an appropriate value. As an input the user needs to specify the path to the file.
-- [```memmap_file_sequence.m```](https://github.com/epnev/ca_source_extraction/blob/master/utilities/memmap/memmap_file_sequence.m): This function assumes that the dataset is stored in a sequence of files, where different files correspond to **different (set of) timesteps** named sequentially. It reads the file and saves it in ```.mat``` format in the same folder and with the same name. As an input the user needs to specify the path to the folder that contains the files. 
+has frame shape (483,492), has 1600 frames, and is stored in 'F' order. These files can be read with the utility function load_memmap in the utilities submodule. 
 
-After it's saved the dataset is read using the ```matfile``` command that doesn't load the dataset in the memory but rather points to it on the hard drive.
+There are two functions for performing this memory mapping and retrieval procedure:
+
+- [```utilities.save_memmap```](https://github.com/agiovann/Constrained_NMF/blob/master/ca_source_extraction/utilities.py): This function assumes that the whole dataset is stored in a list of ```.tif``` files. You should have at least enough memory to open one such file. The function allows also to downsample each movie in any of the x,y,z directions, to remove portions of the beginning of each movie, and to only select a subset of pixels (see documentation) 
+
+- [```utilities.load_memmap```](https://github.com/agiovann/Constrained_NMF/blob/master/ca_source_extraction/utilities.py): This function provides a memory mapped version of the file passed as path. On this file you can do several numpy operations without having to load the file into memory. 
 
 ### Run the CNMF algorithm on spatially overlapping patches
 

@@ -18,11 +18,29 @@ There are two functions for performing this memory mapping and retrieval procedu
 
 ### Run the CNMF algorithm on spatially overlapping patches
 
-Once the dataset is saved in a ```.mmap``` format we can now apply the CNMF algorithm on spatially overlapping patches in parallel. First we specify the coordinates of the patches using the function [```construct_patches.m```](https://github.com/epnev/ca_source_extraction/blob/master/utilities/memmap/construct_patches.m) The function takes as input the dimensions of the dataset ```sizY``` (excluding the number of timesteps), the size of each patch along each dimension ```siz``` and the amount of overlap ```overlap``` in voxels, in each dimension. The output is a cell array where each entry contains the beginning and end points of a patch for each dimension. 
+Once the dataset is saved in a ```.mmap``` format we can now apply the CNMF algorithm on spatially overlapping patches in parallel. The logic of the parcelization and parallel execution is embedded into the map_reduce.run_CNMF_patches function.  The function takes as input 
+1. *an option dictionary*: exactly as in the case of the demo.py example. However, in this case one should take into account that these are the options parameters related to a single patch. Important parameters that should be specified are
+* the expected number of components *per patch* K
+* the expected size of neurons as specified by gSig (gSig=[5,5] means that the neurons are  approximately 11 pixels in x and y)
+* the threshold for merging neurons
+* the p parameter of the autoregressive model
+* *memory_fact* representing the fraction of patch to be processed in a single memory load (decrease this number to optimize memory usage)
 
-#### ```run_CNMF_patches.m```
+2. The geometric parameters describing the patches:
+* the half size receptive field *rf* (rf=10 means that the patches cover an area of 20x20 pixels)
+* the *stride* representing the amount of overlap among patches in pixels
 
-The parallel processing of the different patches is performed with the function [```run_CNMF_patches.m```](https://github.com/epnev/ca_source_extraction/blob/master/run_CNMF_patches.m) The function takes as an input the memory mapped dataset ```data```, the number of cells to be located _in each patch_ ```K```, the size of the Gaussian kernel ```tau``` to be used during initialization with the greedy method and the standard options structure ```options```. Then the standard CNMF procedure is performed and the results for each patch are saved in the struct array ```RESULTS```.
+#### ```map_reduce.run_CNMF_patches```
+
+The parallel processing of the different patches is performed with the function [```map_reduce.run_CNMF_patches```](https://github.com/agiovann/Constrained_NMF/blob/master/ca_source_extraction/map_reduce.py)  Then the standard CNMF procedure is performed on each patch (preprocessing, initialization, update spatial, update temporal, merge, update spatial, update temporal) and the results for each patch are returned in the variables
+
+* A_tot: matrix of spatial filters including all the components found in all the patches and represented in the coordinate frame of the whole frame 
+* C_tot: matrix of calcium traces corresponding to elements in A_tot
+* sn_tot: per pixel noise estimates
+* optional_outputs: dictionary containing the outputs of the algorithm *per patch*
+
+
+saved in the struct array ```RESULTS```.
 
 **Equalization**: An added benefit of processing different spatial patches separately is that the algorithm is looking for cells in an unbiased way throughout the field of view and not only in the brightest areas which is a property of the greedy initialization algorithm. However, this also creates a large number of false positive cells. To deal with this we classify the components using a simple procedure explained below. 
 

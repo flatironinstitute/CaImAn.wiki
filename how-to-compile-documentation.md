@@ -1,6 +1,7 @@
+```
 conda install numpydoc
 pip install autodoc 
-
+```
 go to docs/ folder 
 type make html
 

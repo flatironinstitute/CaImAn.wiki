@@ -1,0 +1,1 @@
+Motion correction is a necessary first step in the pipeline. TO the best of our knowledge all the algorithms for analysis of calcium imaging requires this preprocessing step. 

@@ -1,4 +1,4 @@
-# TUTORIAL NIN
+# TUTORIAL
 
 * [Installation and Spyder](https://github.com/simonsfoundation/CaImAn/wiki/Setting-up-Python-and-getting-to-know-Spyder)
 
@@ -10,4 +10,4 @@
 
 * [Motion Correction](https://github.com/simonsfoundation/CaImAn/wiki/Motion-correction-(rigid-and-piecewise-rigid))
 
-* [Source Extraxction and deconvolution]()
+* [Source Extraxction and deconvolution](https://github.com/simonsfoundation/CaImAn/wiki/Source-extraction-and-deconvolution)

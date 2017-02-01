@@ -137,11 +137,35 @@ print(sloppy_sum(1., 1., real_math = False))
 ```
 
 
-## Saving and loading Python
+## Saving and loading
 
+### In Python
 ```Python
+#saving 
 import numpy as np
-np.save()
+arr_1 = np.ones(10)
+arr_2 = np.zeros(10)
+np.save('ones.npy',arr_1)
+np.savez('ones_and_zeros.npz',arr_zeros = arr_1, arr_ones = arr_2)
+
+#loading 
+arr_1 = np.load('ones.npy')
+with np.load('ones_and_zeros.npz') as ld:
+   print(ld['arr_zeros'])
+   print(ld['arr_ones'])
+```
+### In Matlab format
+```Python
+#saving
+import scipy
+import numpy as np
+arr_1 = np.ones(10)
+arr_2 = np.zeros(10)
+scipy.io.savemat('ones_and_zeros.mat',{'arr_zeros': arr_1, 'arr_ones' : arr_2})
+
+#loading 
+ld = scipy.io.loadmat('ones_and_zeros.mat')
+print(ld['arr_zeros'])
 ```
 
 

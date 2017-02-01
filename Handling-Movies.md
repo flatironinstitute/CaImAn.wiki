@@ -29,7 +29,13 @@ movie_random = cm.movie(np.random.random([1000,100,100]))
 
 ## Saving movies
 
+Movies can be saved in different format (.mat, .tif, .hdf5, etc). In order to save just call the save command with the appropriate file extension. 
 
+```Python
+movie_random.save('movie_random.tif')
+```
+
+It is also possible to save in a memory mappable format. This is an advanced topic that is dealt with in the demos in the root folder.
 
 ## Visualizing movies
 One can also play very efficiently movies with the play function. The play function allows to modulate the exposure, the magnification, the playing frame rate, and adding an offset (sometimes movies are too negative or too positive thus hindering good visualization)

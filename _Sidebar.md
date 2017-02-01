@@ -8,6 +8,6 @@
 
 * [Handling movies](https://github.com/simonsfoundation/CaImAn/wiki/Handling-Movies)
 
-* [Motion Correction]()
+* [Motion Correction](https://github.com/simonsfoundation/CaImAn/wiki/Motion-correction-(rigid-and-piecewise-rigid))
 
 * [Source Extraxction and deconvolution]()

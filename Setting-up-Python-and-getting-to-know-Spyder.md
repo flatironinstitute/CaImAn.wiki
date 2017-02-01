@@ -32,12 +32,42 @@ pip install tifffile
 ```
 # The PYTHONPATH variable
 
-it is important for Python to understand where to look for packages. 
+it is important for Python to understand where to look for packages. There is an environment variable that will let Python know where  to look for packges. For instance, in case of CaImAn, we need to set this variable every time we launch a new shell or terminal:
+```
+export PYTHONPATH="/path/to/caiman:$PYTHONPATH"
+```
+this will tell Python where the package is.
+
+
 # Spyder
 
 Spyder is an interactive programming environment resembling MATLAB in many aspects. Spyder has an editor and an interactive shell. Plus various interesting features like debugging control, inspectors for objects and documentation, variable and folder explorers. 
 
-To launch spyder, after activating your environment 
+To launch Spyder, after activating your environment and updating the PYTHONPATH variable, type
+```
+spyder
+```
+
+Spyder will appear. We suggest to change immediately one of the default behavior. Go to Preferences -> IPython Console -> Graphics and select Backend:Qt5. Restart Spyder. This will prevent inline figure plotting.
+
+
+Once launched, go to the editor and type 
+
+```Python
+#%% DEFINES BLOCKS OF CODE
+import numpy as np # math library
+import scipy # scientific library
+import pylab as pl # plotting library
+#%% this will output some wisdom
+print('Python and Calcium Imaging, a marriage made in heaven')
+#%% this creates a random vector
+a = np.random.random([10,10])
+print(a)
+#%% this will plot something
+pl.imshow(a)
+```
+
+Each of the "#%%" defines a code block, similarly to cells (%%) in MATLAB. In order to run each of the cells press simultaneously CTRL and ENTER. If you want to run and then pass to following cell type simultaneously CTRL and ENTER and SHIFT
 
 
 

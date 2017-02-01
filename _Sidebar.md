@@ -6,7 +6,7 @@
 
 * [IPython notebook](https://github.com/simonsfoundation/CaImAn/wiki/IPython-notebook)
 
-* [Handling movies]()
+* [Handling movies](https://github.com/simonsfoundation/CaImAn/wiki/Handling-Movies)
 
 * [Motion Correction]()
 

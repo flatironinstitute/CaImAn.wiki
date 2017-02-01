@@ -1,0 +1,1 @@
+The most decisive and important step in calcium imaging is to extract regions of interest (ROIs) and spikes from the movies. In [this](https://github.com/simonsfoundation/CaImAn/blob/master/demo_caiman_cnmf.py) file one can find a commented example of such process. 

@@ -14,7 +14,7 @@ the present version of CaImAn
 
 _It is good to know that you can test the code yourself using the [nosetest](http://nose.readthedocs.io/en/latest/) package_
 
-##Important information
+## Important information
 
 _the ground truth is the dataset to which your output result will be compared to._
 

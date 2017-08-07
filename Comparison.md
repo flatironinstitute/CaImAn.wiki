@@ -32,7 +32,7 @@ It is important to know that more information is present about this in the docum
 
 * look at the function in the tests and comparison folders. 
 
-* Investigative comparison is a notebook being developed to go deeper in the understanding of the differences in the comparison. 
+** Investigative comparison is a notebook being developed to go deeper in the understanding of the differences in the comparison. 
 
 ### Create your ground truth
 

@@ -32,7 +32,10 @@ It is important to know that more information is present about this in the docum
 
 * look at the function in the tests and comparison folders. 
 
-** Investigative comparison is a notebook being developed to go deeper in the understanding of the differences in the comparison. 
+### Investigative comparison
+It is a notebook that allows you to go deeper in the understanding of the Comparison of two different results using the bokeh library. 
+You will have to re-run the comparison pipeline using the notebook.
+**Exemple you can generate a groundtruth file from a previous version of CaImAn that you like and know well and compare it to a new version of CaImAn and investigate the differences in results.**
 
 ### Create your ground truth
 

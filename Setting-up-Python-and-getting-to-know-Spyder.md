@@ -1,18 +1,17 @@
 # Set up Anaconda and Spyder
 
-1. Download the [Anaconda Python distribution](https://www.continuum.io/downloads) (I suggest command line  version)
+1. Download the [Anaconda Python distribution](https://www.continuum.io/downloads) (we recommend the commandline version)
 2. Install Anaconda 
-3. Follow instructions to install Caiman [here](https://github.com/simonsfoundation/CaImAn#installation)
+3. Follow these instructions to install Caiman [here](https://github.com/simonsfoundation/CaImAn#installation)
 
 # Python *environments*
 
-Environments are a very useful Python feature. You are allowed to work with different versions of Python and Packages without interference ([cheatsheet](https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)). 
+Environments are a very useful Python feature. They make it easy to work with different versions of Python and Packages without interference ([cheatsheet](https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)). 
 
 # Installing packages
 
-One can install packages with either *conda* or with *pip*. My normal workflow is to check if a package exist in anaconda I will use conda, otherwise pip. For instance:
+One can install packages with either *conda* or with *pip*. When software is available in each, it is preferable to use the version in conda, and use pip as a fallback option (as pip is not very aware of Conda). As an example:
 
-if typing conda install I get: 
 ```
 conda install tifffile
 Fetching package metadata .......
@@ -20,36 +19,39 @@ Solving package specifications: .
 PackageNotFoundError: Package not found: '' Package missing in current osx-64 channels: 
   - tifffile
 
-You can search for packages on anaconda.org with
+You can search for that package on anaconda.org with
 
     anaconda search -t conda tifffile
 ```
 
-the I would type:
+If you can't find it in conda:
 
 ```
 pip install tifffile
 ```
+(if it is not available in conda or pip, you may need to manually install it)
+
 # The PYTHONPATH variable
 
-it is important for Python to understand where to look for packages. There is an environment variable that will let Python know where  to look for packges. For instance, in case of CaImAn, we need to set this variable every time we launch a new shell or terminal:
+This tells Python where to find installed packages if they're not installed in the standard (system) places.
+For example, to use CaImAn, we need to set this variable every time we launch a new shell or terminal:
 ```
 export PYTHONPATH="/path/to/caiman:$PYTHONPATH"
 ```
-this will tell Python where the package is.
-
 
 # Spyder
 
-Spyder is an interactive programming environment resembling MATLAB in many aspects. Spyder has an editor and an interactive shell. Plus various interesting features like debugging control, inspectors for objects and documentation, variable and folder explorers. 
+Spyder is an interactive programming environment with several similarities to MATLAB. Spyder has an editor and an interactive shell. It also has an interface for debugging, inspectors for objects and documentation, and variable and folder explorers. 
 
 To launch Spyder, after activating your environment and updating the PYTHONPATH variable, type
 ```
 spyder
 ```
 
-Spyder will appear. We suggest to change immediately one of the default behavior. Go to Preferences -> IPython Console -> Graphics and select Backend:Qt5. Restart Spyder. This will prevent inline figure plotting.
+Spyder will launch.
 
+There are some settings you'll probably want to change after you launch it for the first time.
+Go to Preferences -> IPython Console -> Graphics and select Backend:Qt5. Restart Spyder. This will prevent inline figure plotting (displaying plots in a separate window).
 
 Once launched, go to the editor and type 
 
@@ -67,9 +69,4 @@ print(a)
 pl.imshow(a)
 ```
 
-Each of the "#%%" defines a code block, similarly to cells (%%) in MATLAB. In order to run each of the cells press simultaneously CTRL and ENTER. If you want to run and then pass to following cell type simultaneously CTRL and ENTER and SHIFT
-
-
-
- 
-
+Each of the "#%%" defines a code block, similarly to cells (%%) in MATLAB. In order to run each of the cells press Control-Enter. If you want to run and then move to the next cell, press Control-Shift-Enter.

@@ -12,4 +12,4 @@
 
 * [Motion Correction](https://github.com/simonsfoundation/CaImAn/wiki/Motion-correction-(rigid-and-piecewise-rigid))
 
-* [Source Extraxction and deconvolution](https://github.com/simonsfoundation/CaImAn/wiki/Source-extraction-and-deconvolution)
+* [Source Extraction and deconvolution](https://github.com/simonsfoundation/CaImAn/wiki/Source-extraction-and-deconvolution)

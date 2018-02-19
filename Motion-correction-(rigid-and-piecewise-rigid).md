@@ -1,6 +1,6 @@
 Motion correction is a necessary first step in the calcium imaging data analysis pipeline. CaImAn uses the NoRMCorre algorithm for performing fast rigid or piecewise rigid motion correction. 
 
-For a demo you can run the notebook [demo_motion_correction.ipynb](https://github.com/flatironinstitute/CaImAn/blob/master/demo_motion_correction.ipynb).   
+For a demo you can run the notebook [`demo_motion_correction.ipynb`](https://github.com/flatironinstitute/CaImAn/blob/master/demo_motion_correction.ipynb).   
 
 More information about the algorithm can be found in the paper:
 

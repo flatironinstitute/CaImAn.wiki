@@ -1,1 +1,3 @@
-The most decisive and important step in calcium imaging is to extract regions of interest (ROIs) and spikes from the movies. In [this](https://github.com/simonsfoundation/CaImAn/blob/master/demo_caiman_cnmf.py) file one can find a commented example of such process. 
+To extract the different sources and deconvolve their activity CaImAn uses the CNMF algorithm. 
+
+Check the demo file [`demo_caiman_basic.py`](https://github.com/flatironinstitute/CaImAn/blob/master/demos_detailed/demo_caiman_basic.py) for a basic demonstration or the file [`demo_pipeline.py`](https://github.com/flatironinstitute/CaImAn/blob/master/demos_detailed/demo_pipeline.py) for a complete pipeline that also includes motion correction. The `demo_pipeline.py` file is also available as a notebook [here](https://github.com/flatironinstitute/CaImAn/blob/master/demo_pipeline.ipynb).

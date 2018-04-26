@@ -1,0 +1,1 @@
+This is a list of known installation related errors and possible fixes:

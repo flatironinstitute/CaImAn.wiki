@@ -1,4 +1,6 @@
-If you already have CaImAn installed, but want to upgrade, please follow this procedure:
+If you have you not used the pip installation before (established in May 2018) follow the instructions in the [README](https://github.com/flatironinstitute/CaImAn) file.
+
+If you already have CaImAn installed with the pip installer, but want to upgrade, please follow this procedure:
 
 From the conda environment you used to install CaImAn:
 1. `pip uninstall caiman`

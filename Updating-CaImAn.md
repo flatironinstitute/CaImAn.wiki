@@ -14,4 +14,4 @@ From the conda environment you used to install CaImAn:
 
 - If you reinstall CaImAn frequently, you can try skip deleting and recreating your Conda environment. In this case you can do only steps 1, 5, and 7 to update the code. However, if the environment file has changed since your last update this may lead to you not the latest version.
 
-- If you used the `pip install -e` option, then you can try updating by simply doing a `git pull`. Again, this might not lead to the latest version of the code if the environment variables have changed.
+- If you used the `pip install -e .` option, then you can try updating by simply doing a `git pull`. Again, this might not lead to the latest version of the code if the environment variables have changed.

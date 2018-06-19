@@ -21,3 +21,7 @@
 * [Language basics](https://github.com/simonsfoundation/CaImAn/wiki/Python-Basics)
 
 * [IPython notebook](https://github.com/simonsfoundation/CaImAn/wiki/IPython-notebook)
+
+# Internal
+
+* [Updating ground truth](https://github.com/flatironinstitute/CaImAn/wiki/Updating-ground-truth)

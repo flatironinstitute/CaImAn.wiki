@@ -10,7 +10,7 @@ From the conda environment you used to install CaImAn:
 5. Do a `git pull` inside your existing code checkout
 6. Recreate and reenter your conda environment as you did in the [README](https://github.com/flatironinstitute/CaImAn)
 7. Do a `pip install .` inside that code checkout
-8. Run `caimanmanager.py install` to reinstall the data directory
+8. Run `caimanmanager.py install` to reinstall the data directory (use `--inplace` if you used the `pip install -e .` during your initial installation).
 
 - If you reinstall CaImAn frequently, you can try skip deleting and recreating your Conda environment. In this case you can do only steps 1, 5, and 7 to update the code. However, if the environment file has changed since your last update this may lead to you not the latest version.
 

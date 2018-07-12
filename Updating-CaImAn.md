@@ -5,7 +5,7 @@ If you already have CaImAn installed with the pip installer, but want to upgrade
 From the conda environment you used to install CaImAn:
 1. `pip uninstall caiman`
 2. remove or rename your ~/caiman_data directory
-3. Remove your conda environment: "conda env remove"
+3. Remove your conda environment: `conda env remove -n NAME_OF_YOUR_ENVIRONMENT`
 4. Close and reopen your shell (to clear out the old conda environment)
 5. Do a `git pull` inside your existing code checkout
 6. Recreate and reenter your conda environment as you did in the [README](https://github.com/flatironinstitute/CaImAn)

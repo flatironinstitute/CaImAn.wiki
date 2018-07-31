@@ -25,3 +25,5 @@
 # Internal
 
 * [Updating ground truth](https://github.com/flatironinstitute/CaImAn/wiki/Updating-ground-truth)
+
+* [Branches and merging](https://github.com/flatironinstitute/CaImAn/wiki/Branches-and-merging)

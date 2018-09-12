@@ -25,5 +25,5 @@
 # Internal
 
 * [Updating ground truth](https://github.com/flatironinstitute/CaImAn/wiki/Updating-ground-truth)
-
 * [Branches and merging](https://github.com/flatironinstitute/CaImAn/wiki/Branches-and-merging)
+* [Updating Github pages docs](https://slack-redir.net/link?url=https%3A%2F%2Fdocs.simonsfoundation.org%2Findex.php%2FUser%3APat_Gunn%2FPlaybooks%2FUpdating_CaImAn_docs)

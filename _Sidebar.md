@@ -1,3 +1,7 @@
+# Tips
+
+* [Tips for using CaImAn](https://github.com/flatironinstitute/CaImAn/wiki/CaImAn-Tips)
+
 # Troubleshooting
 
 * [Updating CaImAn](https://github.com/flatironinstitute/CaImAn/wiki/Updating-CaImAn)

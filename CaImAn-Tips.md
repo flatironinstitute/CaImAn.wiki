@@ -22,6 +22,21 @@
 
 ## 1p processing tips
 
+- For microendoscopic 1p data use CNMF-E's background model and initialization method by setting `center_psf=True`, `method_init='corr_pnr'` and `ring_size_factor` to some value around 1.5.
+In this case the spatial and temporal components are updated during the initialization phase, hence use `only_init_patch=True`.
+
+- Other important parameters for microendoscopic 1p data are `gSig`, `gSiz`, `min_corr` and `min_pnr`.
+`gSig` specifies the gaussian width of a 2D gaussian kernel, which approximates a neuron
+and `gSiz` the average diameter of a neuron, in general `4*gSig+1`. 
+To pick the thresholds `min_corr` and `min_pnr` you can use `caiman.utils.visualization.inspect_correlation_pnr` and vary the slider values.
+
+- Because the background has no high spatial frequency components, it can be spatially downscaled to speed up processing without loss in accuracy, e.g. by a factor of 2 by setting `ssub_B=2`.
+
+- The exact background can be returned as full rank matrix (`gnb=-1`), or more compactly as parameters of the ring model (`gnb=0`), or not at all (`gnb<-1`). Further the background can also be approximated as low rank matrix by setting `gnb` to the desired rank. `gnb=0` is usually the desired choice. If you have plenty of RAM and process in patches `gnb=-1` is a good and faster option.
+
+- The CNMF-E algorithm poses high demands on RAM. There is however a trade off between computing time and memory usage when processing in patches. The number of processes `n_processes` specifies how many patches are processed in parallel, thus a higher number decreases computing time but increases RAM usage. 
+If you have insufficient RAM, use a smaller value for `n_processes` to reduce memory consumption, or don't even use parallelization at all by setting `dview=None`.
+
 ## Deconvolution tips
 
 - Simultaneous deconvolution and source extraction can mostly offer benefits in particularly low SNR data. In most cases, running source extraction without deconvolution (`p=0`), followed by deconvolution will be sufficient.

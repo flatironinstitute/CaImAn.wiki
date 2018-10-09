@@ -16,9 +16,18 @@
 
 - Spatial downsampling can lead to significant speed gains, often at no expense in terms of accuracy. It can be set through the parameter `ds_factor`.
 
-- When using the CNN for screening candidate components, the usage of a GPU can lead to significant computational gainings.
+- When using the CNN for screening candidate components, the usage of a GPU can lead to significant computational gains.
 
 ## CaImAn Batch processing tips
+- In order to optimize memory consumption and parallelize computing, it is suggested to adopt computing in patches (see companion paper). The user will inspect the correlation image and select an appropriate number of neurons per each patch. The `params.patches['rf']' and `params.patches.stride' parameters controls the size of patches and their overlap. Given the patch size and the correlation image the user can set an upper bound on the number of neurons per patches     
+
+- Important parameters for selecting components based on quality are 
+ - the CNN lower bound and upper threshold  `params.quality.cnn_lowest` and `params.quality.min_cnn_thr`
+ - the trace SNR `params.quality.min_SNR` 
+ - the footprint consistency threshold `params.quality.rval_thr` 
+
+The used should explore these parameters around the default to optimize for specific data sets.
+
 
 ## 1p processing tips
 

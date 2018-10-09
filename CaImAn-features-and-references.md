@@ -1,5 +1,7 @@
 ## Features
 
+CaImAn includes a variety of scalable methods for the analysis of calcium imaging data:
+
 * **Handling of very large datasets** 
     * Memory mapping 
     * Parallel processing in patches

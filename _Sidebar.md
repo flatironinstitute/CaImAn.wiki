@@ -7,8 +7,9 @@
 * [Updating CaImAn](https://github.com/flatironinstitute/CaImAn/wiki/Updating-CaImAn)
 * [Parallel Processing - Clustering](https://github.com/flatironinstitute/CaImAn/wiki/On-Clustering)
 
-# Tutorial
+# CaImAn Info and Tutorials
 
+* [CaImAn Features](https://github.com/flatironinstitute/CaImAn/wiki/CaImAn-features-and-references)
 * [Motion Correction](https://github.com/simonsfoundation/CaImAn/wiki/Motion-correction-(rigid-and-piecewise-rigid))
 * [Source Extraction and deconvolution](https://github.com/simonsfoundation/CaImAn/wiki/Source-extraction-and-deconvolution)
 * [Handling movies](https://github.com/simonsfoundation/CaImAn/wiki/Handling-Movies)

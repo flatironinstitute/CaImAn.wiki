@@ -6,6 +6,7 @@
 
 * [Updating CaImAn](https://github.com/flatironinstitute/CaImAn/wiki/Updating-CaImAn)
 * [Parallel Processing - Clustering](https://github.com/flatironinstitute/CaImAn/wiki/On-Clustering)
+* [Known Issues](Known Issues)
 
 # CaImAn Info and Tutorials
 

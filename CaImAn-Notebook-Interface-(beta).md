@@ -78,7 +78,6 @@ It also shows a plot of the shifts made to correct the motion. In rigid mode, th
 
 * Patches? CNMF-E can run in two modes: patches or single field of view (FOV). Patches mode will break up each frame into multiple pieces and process them independently. On computers with multiple processors, this can be much faster. However, patches mode can produce unwanted reconstruction artifacts when the pieces are poorly re-assembled.
 * You can downsample in the CNMF-E stage, spatially (height and width) and temporally (frames/time). However, if you already downsampled during motion correction, you probably should not downsample again.
-* 6
 * K is the estimated number of neurons in your field of view. This parameter helps the algorithm detect the correct number of neurons. It does not need to be highly accurate; an over-estimate is better.
 * gSig This is the estimated half-width (radius) of each neuron in the movie, in pixel values. The default value will work in most cases.
 * gSiz This is related to gSig and typically the default value will work fine.

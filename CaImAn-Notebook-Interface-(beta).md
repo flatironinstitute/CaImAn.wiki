@@ -18,7 +18,7 @@ The interface is under active development with bug fixes and new features added 
 
 While the interface is aimed at users with limited programming experience, the installation currently requires entering a few text commands into a command line prompt (e.g. Terminal on Mac). We are actively exploring ways of making the interface a standalone, downloadable Desktop application.
 
-Navigate your browser to https://github.com/flatironinstitute/CaImAn
+1. Navigate your browser to https://github.com/flatironinstitute/CaImAn
 2. Scroll down to find the installation instructions for your operating system using Git. Install using the
 developer option, i.e. using ”pip install e .”. You must have the conda package manager installed already
 3. Change your directory to the git directory containing CaIman, then find the "nb_interface" folder.

@@ -13,6 +13,7 @@ fileparts = fname.split(".")
 for t in np.arange(0,T,L):
    m[t:t+L].save((".").join(fileparts[:-1]) + '_' + str(t//L) + '.' + fileparts[-1])
 ```
+HDF5/H5 files in general do not suffer from this problem.
 
 - Single frame files should be avoided. The reason is that several functions, e.g. motion correction, memory mapping, are designed to work on small sets of frames and in general assume that each file has more than 1 frames. If your data is saved as a series of single frame files, you should convert them in a single (or multiple) files. You can do this by using the following script:
 ```

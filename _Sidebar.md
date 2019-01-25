@@ -1,6 +1,7 @@
 # Tips
 
 * [Tips for using CaImAn](https://github.com/flatironinstitute/CaImAn/wiki/CaImAn-Tips)
+* [File types and sizes](https://github.com/flatironinstitute/CaImAn/wiki/On-file-types-and-sizes)
 
 # Troubleshooting
 

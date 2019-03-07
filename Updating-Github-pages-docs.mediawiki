@@ -28,6 +28,4 @@ You will want:
 (add a nice commit message, maybe just the date you're doing the rebuild)
  git push
 ===After you are done===
-Wait about 5 minutes, and then visit
- https://flatironinstitute.github.io/CaImAn
-to make sure it all went ok.
+Wait about 5 minutes, and then visit https://flatironinstitute.github.io/CaImAn to make sure it all went ok.

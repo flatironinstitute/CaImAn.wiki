@@ -1,1 +1,1 @@
-Welcome to the CaImAn wiki! Look at the sidebar on the right for the issues covered here.
+The wiki is slowly being phased out. Check our [documentation](https://caiman.readthedocs.io/en/master/) instead.

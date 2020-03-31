@@ -17,6 +17,7 @@
 * [Handling movies](https://github.com/simonsfoundation/CaImAn/wiki/Handling-Movies)
 * [Comparisons](https://github.com/simonsfoundation/CaImAn/wiki/Comparison)
 * [Interpreting Results](https://github.com/flatironinstitute/CaImAn/wiki/Interpreting-Results)
+* [Training MASK R-CNNs](https://github.com/flatironinstitute/CaImAn/wiki/Training-Mask-R-CNN-with-manually-annotated-datasets)
 
 # Python Basics
 

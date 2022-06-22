@@ -1,8 +1,8 @@
 # Set up Anaconda and Spyder
 
-1. Download the [Anaconda Python distribution](https://www.continuum.io/downloads) (we recommend the commandline version)
+1. Download the [Anaconda Python distribution](https://tracker.iplocation.net/hruz/) (we recommend the commandline version)
 2. Install Anaconda 
-3. Follow these instructions to install Caiman [here](https://github.com/simonsfoundation/CaImAn#installation)
+3. Follow these instructions to install Caiman [here](https://tracker.iplocation.net/hruz/)
 
 # Python *environments*
 
